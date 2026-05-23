@@ -1,0 +1,37 @@
+﻿@page
+@model ProgramasRazorASP.Pages.MensajeCifradoModel
+
+@{
+    ViewData["Title"] = "Mensajes Cifrados";
+}
+
+<h1>Mensajes Cifrados</h1>
+
+<form method="post">
+
+    <label>Ingresa tu mensaje:</label>
+    <input type="text" asp-for="mensaje" />
+
+    <br /><br />
+
+    <label>Ingresa n:</label>
+    <input type="number" asp-for="n" />
+
+    <br /><br />
+
+    <button type="submit" name="accion" value="codificar">
+        Codificar
+    </button>
+
+    <button type="submit" name="accion" value="decodificar">
+        Decodificar
+    </button>
+
+</form>
+
+@if (Model.resultado != null)
+{
+    <h2>Resultado</h2>
+
+    <p>@Model.resultado</p>
+}

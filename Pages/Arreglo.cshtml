@@ -1,0 +1,30 @@
+﻿@page
+@model ProgramasRazorASP.Pages.ArregloModel
+@{
+    ViewData["Title"] = "Arreglo";
+}
+<h1>Programa 4</h1>
+
+<h2>Arreglo Aleatorio</h2>
+
+@foreach (int numero in Model.arreglo)
+{
+    <p>@numero</p>
+}
+
+<h2>Resultados</h2>
+
+<p><strong>Suma:</strong> @Model.suma</p>
+
+<p><strong>Promedio:</strong> @Model.promedio</p>
+
+<p><strong>Moda:</strong> @Model.moda</p>
+
+<p><strong>Mediana:</strong> @Model.mediana</p>
+
+<h2>Arreglo Ordenado</h2>
+
+@foreach (int numero in Model.arregloOrdenado)
+{
+    <p>@numero</p>
+}

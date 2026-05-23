@@ -1,0 +1,46 @@
+﻿@page
+@model ProgramasRazorASP.Pages.SumatoriaModel
+@{
+    ViewData["Title"] = "Sumatoria";
+}
+<h1>Binomio de Newton</h1>
+
+<form method="post">
+
+    <label>a:</label>
+    <input type="number" asp-for="a" />
+
+    <br /><br />
+
+    <label>b:</label>
+    <input type="number" asp-for="b" />
+
+    <br /><br />
+
+    <label>x:</label>
+    <input type="number" asp-for="x" />
+
+    <br /><br />
+
+    <label>y:</label>
+    <input type="number" asp-for="y" />
+
+    <br /><br />
+
+    <label>n:</label>
+    <input type="number" asp-for="n" />
+
+    <br /><br />
+
+    <button type="submit">
+        Calcular
+    </button>
+
+</form>
+
+@if (Model.resultado != null)
+{
+    <h2>Resultado</h2>
+
+    <p>@Model.resultado</p>
+}
